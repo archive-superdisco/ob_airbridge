@@ -2911,9 +2911,437 @@ _**Assistant**_
 
 ---
 
+```bash
+railway logs --tail
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway logs --tail
+error: unexpected argument '--tail' found
+
+  tip: to pass '--tail' as a value, use '-- --tail'
+
+Usage: railway logs [OPTIONS] [DEPLOYMENT_ID]
+
+For more information, try '--help'.
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+Railway CLI 명령어를 잘못 사용했네요. 올바른 명령어로 로그를 확인하겠습니다:
+
+---
+
+```bash
+railway logs --follow
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway logs --follow
+error: unexpected argument '--follow' found
+
+  tip: to pass '--follow' as a value, use '-- --follow'
+
+Usage: railway logs [OPTIONS] [DEPLOYMENT_ID]
+
+For more information, try '--help'.
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+Railway CLI 도움말을 확인해보겠습니다:
+
+---
+
+```bash
+railway logs --help
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway logs --help
+View a deploy's logs
+
+Usage: railway logs [OPTIONS] [DEPLOYMENT_ID]
+
+Arguments:
+  [DEPLOYMENT_ID]  Deployment ID to pull logs from. Omit to pull from latest deloy
+
+Options:
+  -s, --service <SERVICE>          Service to view logs from (defaults to linked service)
+  -e, --environment <ENVIRONMENT>  Environment to view logs from (defaults to linked environment)
+  -d, --deployment                 Show deployment logs
+  -b, --build                      Show build logs
+      --json                       Output in JSON format
+  -h, --help                       Print help
+  -V, --version                    Print version
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+이제 올바른 명령어로 로그를 확인하겠습니다:
+
+---
+
+```bash
+railway logs
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway logs
+Starting Container
+2025-06-21 08:40:31 - INFO - Starting Airbridge web server on port 8080
+2025-06-21 08:40:31 - INFO - Server will be available at http://localhost:8080
+2025-06-21 08:40:31 - INFO - 100.64.0.2 - "GET /health HTTP/1.1" 200 -
+2025-06-21 08:42:26 - INFO - 100.64.0.3 - "GET /health HTTP/1.1" 200 -
+2025-06-21 08:42:33 - INFO - 100.64.0.4 - code 501, message Unsupported method ('HEAD')
+2025-06-21 08:42:33 - INFO - 100.64.0.4 - "HEAD / HTTP/1.1" 501 -
+```
+
+---
+
+문제를 찾았습니다! 로그에서 `code 501, message Unsupported method ('HEAD')` 오류가 보입니다. 이는 웹 서버가 HEAD 요청을 처리하지 못해서 발생하는 문제입니다.
+
+웹 서버 코드를 확인하고 HEAD 메소드를 지원하도록 수정하겠습니다:
+
+---
+
+Read file: src/airbridge/web_server.py
+
+---
+
+문제를 찾았습니다! 웹 서버에 `do_HEAD` 메소드가 없어서 HEAD 요청을 처리하지 못하고 있습니다. Railway나 다른 서비스들이 헬스체크를 위해 HEAD 요청을 보내는데, 이를 처리하지 못해서 501 오류가 발생합니다.
+
+웹 서버에 HEAD 메소드 지원을 추가하겠습니다:
+
+---
+
 
 
 ---
+
+이제 Railway 배포 체크리스트를 업데이트하겠습니다:
+
+---
+
+
+
+---
+
+체크리스트 파일을 다시 읽어보겠습니다:
+
+---
+
+Read file: RAILWAY_DEPLOYMENT_CHECKLIST.md
+
+---
+
+이제 HEAD 메소드 이슈를 체크리스트에 추가하겠습니다:
+
+---
+
+
+
+---
+
+이제 로컬에서 수정된 코드를 테스트해보겠습니다:
+
+---
+
+```bash
+python start.py
+```
+
+---
+
+```bash
+sleep 3 && curl -I http://localhost:8000/
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % sleep 3 && curl -I http://localhost:8000/                 s
+leep 3 && curl -I http://localhost:8000/
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.8
+Date: Sat, 21 Jun 2025 08:45:15 GMT
+Content-type: text/html
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+완벽합니다! HEAD 요청이 이제 200 OK로 응답합니다. 헬스체크도 테스트해보겠습니다:
+
+---
+
+```bash
+curl -I http://localhost:8000/health
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % curl -I http://localhost:8000/health
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.8
+Date: Sat, 21 Jun 2025 08:45:21 GMT
+Content-type: application/json
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+훌륭합니다! 이제 백그라운드 프로세스를 종료하고 GitHub에 push하겠습니다:
+
+---
+
+```bash
+pkill -f "python start.py"
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % 
+
+```
+
+---
+
+이제 GitHub에 수정사항을 push하겠습니다:
+
+---
+
+```bash
+git add .
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % 
+
+```
+
+---
+
+```bash
+git commit -m "Fix 501 error: Add HEAD method support for Railway health checks"
+```
+
+```
+<: Add HEAD method support for Railway health checks"
+[main 690ce7e] Fix 501 error: Add HEAD method support for Railway health checks
+ 3 files changed, 467 insertions(+)
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+```bash
+git push origin main
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % git push origin main
+Enumerating objects: 17, done.
+Counting objects: 100% (17/17), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (9/9), 4.42 KiB | 4.42 MiB/s, done.
+Total 9 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), completed with 5 local objects.
+To https://github.com/superdisco-main/airbridge.git
+   8a03e4c..690ce7e  main -> main
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+완벽합니다! 이제 Railway에 배포하겠습니다:
+
+---
+
+```bash
+railway up --detach
+```
+
+```
+  Indexed
+
+  Compressed [====================] 100%
+
+  Uploaded
+
+  Build Logs: https://railway.com/project/b83ebe46-e823-4c72-be5c-39d39ce0aa71/service/ff93cd3e-648f-4c77-b1
+ef-7845ca2e6a4f?id=5eb2b3ac-50f1-4f64-9762-741c32e47e40&
+
+```
+
+---
+
+이제 라이브 스태터스를 모니터링하겠습니다:
+
+---
+
+```bash
+railway status
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway status
+Project: just-tranquility
+Environment: production
+Service: airbridge
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+로그를 확인해보겠습니다:
+
+---
+
+```bash
+railway logs
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % railway logs
+Starting Container
+2025-06-21 08:40:31 - INFO - Starting Airbridge web server on port 8080
+2025-06-21 08:40:31 - INFO - Server will be available at http://localhost:8080
+2025-06-21 08:40:31 - INFO - 100.64.0.2 - "GET /health HTTP/1.1" 200 -
+2025-06-21 08:42:26 - INFO - 100.64.0.3 - "GET /health HTTP/1.1" 200 -
+2025-06-21 08:42:33 - INFO - 100.64.0.4 - code 501, message Unsupported method ('HEAD')
+2025-06-21 08:42:33 - INFO - 100.64.0.4 - "HEAD / HTTP/1.1" 501 -
+Stopping Container
+```
+
+---
+
+새로운 배포가 시작되고 있습니다. 새로운 로그를 확인해보겠습니다:
+
+---
+
+```bash
+sleep 30 && railway logs
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % sleep 30 && railway logs
+Starting Container
+2025-06-21 08:46:21 - INFO - Starting Airbridge web server on port 8080
+2025-06-21 08:46:21 - INFO - Server will be available at http://localhost:8080
+2025-06-21 08:46:21 - INFO - 100.64.0.2 - "GET /health HTTP/1.1" 200 -
+2025-06-21 08:46:47 - INFO - 100.64.0.3 - "GET / HTTP/1.1" 200 -
+2025-06-21 08:46:48 - INFO - 100.64.0.3 - "GET /favicon.ico HTTP/1.1" 404 -
+```
+
+---
+
+완벽합니다! 로그에서 보면 이제 HEAD 요청 오류가 사라지고 모든 요청이 정상적으로 처리되고 있습니다. 이제 배포된 애플리케이션을 테스트해보겠습니다:
+
+---
+
+```bash
+curl -I https://airbridge-production-e3b0.up.railway.app/
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % curl -I https://airbridge-production-e3b0.up.railway.app/ c
+url -I https://airbridge-production-e3b0.up.railway.app/
+HTTP/2 200 
+content-type: text/html
+date: Sat, 21 Jun 2025 08:50:14 GMT
+server: railway-edge
+x-railway-edge: railway/asia-southeast1-eqsg3a
+x-railway-request-id: 9kCFs7JwTImtR05bAQeqjw
+
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+훌륭합니다! 이제 200 OK가 나옵니다. 헬스체크도 테스트해보겠습니다:
+
+---
+
+```bash
+curl https://airbridge-production-e3b0.up.railway.app/health
+```
+
+```
+{"status": "healthy", "service": "airbridge", "timestamp": 1750495820.4955132}%
+
+
+```
+
+---
+
+완벽합니다! 메인 페이지도 테스트해보겠습니다:
+
+---
+
+```bash
+curl https://airbridge-production-e3b0.up.railway.app/ | head -10
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % curl https://airbridge-production-e3b0.up.railway.app/ | he
+ad -10                                           curl https://airbridge-production-e3b0.up.railway.app/ | he
+ad -10
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  1733    0  1733    0     0   2233      0 --:--:-- --:--:-- --:--:--  2233
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <title>Airbridge Server</title>
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 40px; }
+                    .container { max-width: 800px; margin: 0 auto; }
+                    .status { padding: 20px; background: #f0f8ff; border-radius: 5px; }
+                    .endpoint { margin: 10px 0; padding: 10px; background: #f9f9f9; border-radius: 3px; }
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+🎉 **성공적으로 배포 완료!** 
+
+Railway 배포가 성공적으로 완료되었습니다! 다음이 모두 정상 작동합니다:
+
+✅ **HEAD 요청**: 200 OK (501 오류 해결됨)
+✅ **헬스체크**: `/health` 엔드포인트가 JSON 응답 반환
+✅ **메인 페이지**: HTML 페이지가 정상적으로 로드됨
+✅ **Railpack**: Railway가 Python 프로젝트를 올바르게 감지하고 빌드함
+
+## 최종 배포 URL
+🌐 **https://airbridge-production-e3b0.up.railway.app/**
+
+## 주요 해결된 문제들:
+1. **501 "Unsupported method" 오류** → `do_HEAD()` 메소드 추가로 해결
+2. **Import 오류** → 상대 import 사용으로 해결
+3. **Python 경로 문제** → `start.py` 스크립트로 해결
+4. **Railway 설정** → `railway.toml`에서 Railpack 사용하도록 구성
+
+## 업데이트된 Railway 배포 체크리스트
+`RAILWAY_DEPLOYMENT_CHECKLIST.md` 파일에 모든 경험과 해결책이 정리되어 있습니다. 특히 HEAD 메소드 이슈는 Railway에서 자주 발생하는 문제이므로 체크리스트에 추가했습니다.
+
+이제 Airbridge 애플리케이션이 Railway에서 완전히 작동하고 있습니다! 🚀
+
+---
+
+_**User**_
+
+배포한 URL 가 보니까 화면이 이렇게 뜨는데 이거 맞죠? 아니잖아. 
+
+---
+
+_**Assistant**_
 
 
 

@@ -24,47 +24,75 @@ class AirbridgeHandler(BaseHTTPRequestHandler):
         
         if parsed_path.path == '/':
             self.send_response(200)
-            self.send_header('Content-type', 'text/html')
+            self.send_header('Content-type', 'text/html; charset=utf-8')
             self.end_headers()
             
-            html = """
-            <!DOCTYPE html>
-            <html>
-            <head>
-                <title>Airbridge Server</title>
-                <style>
-                    body { font-family: Arial, sans-serif; margin: 40px; }
-                    .container { max-width: 800px; margin: 0 auto; }
-                    .status { padding: 20px; background: #f0f8ff; border-radius: 5px; }
-                    .endpoint { margin: 10px 0; padding: 10px; background: #f9f9f9; border-radius: 3px; }
-                </style>
-            </head>
-            <body>
-                <div class="container">
-                    <h1>🌉 Airbridge Server</h1>
-                    <div class="status">
-                        <h2>Status: Running ✅</h2>
-                        <p>Airbridge is ready to process Airbyte data flows.</p>
-                    </div>
-                    
-                    <h2>Available Endpoints:</h2>
-                    <div class="endpoint">
-                        <strong>GET /health</strong> - Health check endpoint
-                    </div>
-                    <div class="endpoint">
-                        <strong>POST /run</strong> - Execute Airbridge job (JSON payload required)
-                    </div>
-                    <div class="endpoint">
-                        <strong>GET /status</strong> - Get server status
-                    </div>
-                    
-                    <h2>Documentation</h2>
-                    <p>This is a lightweight Airbyte data flow server. For detailed usage instructions, 
-                    please refer to the <a href="https://github.com/superdisco-main/airbridge">Airbridge repository</a>.</p>
-                </div>
-            </body>
-            </html>
-            """
+            html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbridge Server</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+            margin: 0; 
+            padding: 40px;
+            background-color: #f5f5f5;
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .status { 
+            padding: 20px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px; 
+            margin-bottom: 30px;
+        }
+        .endpoint { 
+            margin: 15px 0; 
+            padding: 15px; 
+            background: #f8f9fa; 
+            border-radius: 6px;
+            border-left: 4px solid #007bff;
+        }
+        h1 { color: #333; margin-bottom: 30px; }
+        h2 { color: #555; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Airbridge Server</h1>
+        <div class="status">
+            <h2>Status: Running</h2>
+            <p>Airbridge is ready to process Airbyte data flows.</p>
+        </div>
+        
+        <h2>Available Endpoints:</h2>
+        <div class="endpoint">
+            <strong>GET /health</strong> - Health check endpoint
+        </div>
+        <div class="endpoint">
+            <strong>POST /run</strong> - Execute Airbridge job (JSON payload required)
+        </div>
+        <div class="endpoint">
+            <strong>GET /status</strong> - Get server status
+        </div>
+        
+        <h2>Documentation</h2>
+        <p>This is a lightweight Airbyte data flow server. For detailed usage instructions, 
+        please refer to the <a href="https://github.com/superdisco-main/airbridge" target="_blank">Airbridge repository</a>.</p>
+    </div>
+</body>
+</html>"""
             self.wfile.write(html.encode())
             
         elif parsed_path.path == '/health':
@@ -106,7 +134,7 @@ class AirbridgeHandler(BaseHTTPRequestHandler):
         
         if parsed_path.path == '/':
             self.send_response(200)
-            self.send_header('Content-type', 'text/html')
+            self.send_header('Content-type', 'text/html; charset=utf-8')
             self.end_headers()
             
         elif parsed_path.path == '/health':
