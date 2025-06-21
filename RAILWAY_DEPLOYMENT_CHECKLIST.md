@@ -114,6 +114,11 @@ if __name__ == '__main__':
    - [ ] Railway uses HEAD requests for health checks
    - [ ] HEAD method should mirror GET but without response body
 
+5. **If HTML displays strange characters (encoding issues):**
+   - [ ] Set Content-Type header to `text/html; charset=utf-8`
+   - [ ] Add `<meta charset="UTF-8">` to HTML head
+   - [ ] Ensure all text is properly encoded
+
 ## Environment Variables
 - [ ] Set PYTHONPATH if needed: `railway variables set PYTHONPATH=/app/src`
 - [ ] Add any required API keys or config variables
