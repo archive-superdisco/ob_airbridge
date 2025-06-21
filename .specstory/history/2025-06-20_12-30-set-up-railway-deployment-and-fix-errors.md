@@ -1285,6 +1285,1198 @@ rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
 
 ---
 
+```bash
+git add .
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % 
+
+```
+
+---
+
+
+
+---
+
+```bash
+git config user.email "test@example.com" && git config user.name "Developer"
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % 
+
+```
+
+---
+
+```bash
+git commit -m "Configure Railway deployment with Railpack - fix imports and add start script"
+```
+
+```
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge % 
+ create mode 100644 config/raw/catalog/source_toggl_catalog.json
+ create mode 100644 config/raw/catalog/source_toggl_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_tplcentral_catalog.json
+ create mode 100644 config/raw/catalog/source_trello_catalog.json
+ create mode 100644 config/raw/catalog/source_trello_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_trustpilot_catalog.json
+ create mode 100644 config/raw/catalog/source_trustpilot_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_tvmaze_schedule_catalog.json
+ create mode 100644 config/raw/catalog/source_tvmaze_schedule_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_twilio_catalog.json
+ create mode 100644 config/raw/catalog/source_twilio_taskrouter_catalog.json
+ create mode 100644 config/raw/catalog/source_twilio_taskrouter_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_twitter_catalog.json
+ create mode 100644 config/raw/catalog/source_twitter_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_tyntec_sms_catalog.json
+ create mode 100644 config/raw/catalog/source_tyntec_sms_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_typeform_catalog.json
+ create mode 100644 config/raw/catalog/source_typeform_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_unleash_catalog.json
+ create mode 100644 config/raw/catalog/source_unleash_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_us_census_catalog.json
+ create mode 100644 config/raw/catalog/source_us_census_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_vantage_catalog.json
+ create mode 100644 config/raw/catalog/source_vantage_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_visma_economic_catalog.json
+ create mode 100644 config/raw/catalog/source_visma_economic_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_vitally_catalog.json
+ create mode 100644 config/raw/catalog/source_vitally_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_waiteraid_catalog.json
+ create mode 100644 config/raw/catalog/source_waiteraid_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_weatherstack_catalog.json
+ create mode 100644 config/raw/catalog/source_weatherstack_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_webflow_catalog.json
+ create mode 100644 config/raw/catalog/source_webflow_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_whisky_hunter_catalog.json
+ create mode 100644 config/raw/catalog/source_whisky_hunter_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_wikipedia_pageviews_catalog.json
+ create mode 100644 config/raw/catalog/source_wikipedia_pageviews_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_woocommerce_catalog.json
+ create mode 100644 config/raw/catalog/source_woocommerce_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_workable_catalog.json
+ create mode 100644 config/raw/catalog/source_workable_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_workramp_catalog.json
+ create mode 100644 config/raw/catalog/source_workramp_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_wrike_catalog.json
+ create mode 100644 config/raw/catalog/source_wrike_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_xero_catalog.json
+ create mode 100644 config/raw/catalog/source_xero_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_xkcd_catalog.json
+ create mode 100644 config/raw/catalog/source_xkcd_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_yahoo_finance_price_catalog.json
+ create mode 100644 config/raw/catalog/source_yahoo_finance_price_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_yandex_metrica_catalog.json
+ create mode 100644 config/raw/catalog/source_yandex_metrica_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_yotpo_catalog.json
+ create mode 100644 config/raw/catalog/source_yotpo_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_younium_catalog.json
+ create mode 100644 config/raw/catalog/source_younium_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_youtube_analytics_catalog.json
+ create mode 100644 config/raw/catalog/source_youtube_analytics_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zapier_supported_storage_catalog.json
+ create mode 100644 config/raw/catalog/source_zapier_supported_storage_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_chat_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_chat_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_sell_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_sell_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_sunshine_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_sunshine_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_support_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_support_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_talk_catalog.json
+ create mode 100644 config/raw/catalog/source_zendesk_talk_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zenefits_catalog.json
+ create mode 100644 config/raw/catalog/source_zenefits_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zenloop_catalog.json
+ create mode 100644 config/raw/catalog/source_zenloop_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zoho_crm_catalog.json
+ create mode 100644 config/raw/catalog/source_zoho_crm_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zoom_catalog.json
+ create mode 100644 config/raw/catalog/source_zoom_configured_catalog.json
+ create mode 100644 config/raw/catalog/source_zuora_catalog.json
+ create mode 100644 config/raw/catalog/source_zuora_configured_catalog.json
+ create mode 100644 "config/raw/catalog/source\342\200\224chargebee-catalog.json"
+ create mode 100644 config/raw/destination/airbyte_cdk_destination_spec.json
+ create mode 100644 config/raw/destination/airbyte_integrations_destination_spec.json
+ create mode 100644 config/raw/destination/destination_amazon_sqs_destination_spec.json
+ create mode 100644 config/raw/destination/destination_aws_datalake_destination_spec.json
+ create mode 100644 config/raw/destination/destination_azure_blob_storage_destination_spec.json
+ create mode 100644 config/raw/destination/destination_bigquery_destination_spec.json
+ create mode 100644 config/raw/destination/destination_cassandra_destination_spec.json
+ create mode 100644 config/raw/destination/destination_clickhouse_destination_spec.json
+ create mode 100644 config/raw/destination/destination_convex_destination_spec.json
+ create mode 100644 config/raw/destination/destination_csv_destination_spec.json
+ create mode 100644 config/raw/destination/destination_cumulio_destination_spec.json
+ create mode 100644 config/raw/destination/destination_databend_destination_spec.json
+ create mode 100644 config/raw/destination/destination_databricks_destination_spec.json
+ create mode 100644 config/raw/destination/destination_doris_destination_spec.json
+ create mode 100644 config/raw/destination/destination_duckdb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_dynamodb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_e2e_test_destination_spec.json
+ create mode 100644 config/raw/destination/destination_elasticsearch_destination_spec.json
+ create mode 100644 config/raw/destination/destination_exasol_destination_spec.json
+ create mode 100644 config/raw/destination/destination_firebolt_destination_spec.json
+ create mode 100644 config/raw/destination/destination_firestore_destination_spec.json
+ create mode 100644 config/raw/destination/destination_gcs_destination_spec.json
+ create mode 100644 config/raw/destination/destination_google_sheets_destination_spec.json
+ create mode 100644 config/raw/destination/destination_iceberg_destination_spec.json
+ create mode 100644 config/raw/destination/destination_kafka_destination_spec.json
+ create mode 100644 config/raw/destination/destination_keen_destination_spec.json
+ create mode 100644 config/raw/destination/destination_kinesis_destination_spec.json
+ create mode 100644 config/raw/destination/destination_kvdb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_langchain_destination_spec.json
+ create mode 100644 config/raw/destination/destination_local_json_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mariadb_columnstore_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mariadb_columnstore_source_spec.json
+ create mode 100644 config/raw/destination/destination_meilisearch_destination_spec.json
+ create mode 100644 config/raw/destination/destination_milvus_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mongodb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mongodb_source_spec.json
+ create mode 100644 config/raw/destination/destination_mqtt_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mqtt_source_spec.json
+ create mode 100644 config/raw/destination/destination_mssql_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mssql_source_spec.json
+ create mode 100644 config/raw/destination/destination_mysql_destination_spec.json
+ create mode 100644 config/raw/destination/destination_mysql_source_spec.json
+ create mode 100644 config/raw/destination/destination_oracle_destination_spec.json
+ create mode 100644 config/raw/destination/destination_oracle_source_spec.json
+ create mode 100644 config/raw/destination/destination_pinecone_destination_spec.json
+ create mode 100644 config/raw/destination/destination_postgres_destination_spec.json
+ create mode 100644 config/raw/destination/destination_postgres_source_spec.json
+ create mode 100644 config/raw/destination/destination_pubsub_destination_spec.json
+ create mode 100644 config/raw/destination/destination_pubsub_source_spec.json
+ create mode 100644 config/raw/destination/destination_pulsar_destination_spec.json
+ create mode 100644 config/raw/destination/destination_pulsar_source_spec.json
+ create mode 100644 config/raw/destination/destination_qdrant_destination_spec.json
+ create mode 100644 config/raw/destination/destination_r2_destination_spec.json
+ create mode 100644 config/raw/destination/destination_r2_source_spec.json
+ create mode 100644 config/raw/destination/destination_rabbitmq_destination_spec.json
+ create mode 100644 config/raw/destination/destination_redis_destination_spec.json
+ create mode 100644 config/raw/destination/destination_redis_source_spec.json
+ create mode 100644 config/raw/destination/destination_redpanda_destination_spec.json
+ create mode 100644 config/raw/destination/destination_redpanda_source_spec.json
+ create mode 100644 config/raw/destination/destination_redshift_destination_spec.json
+ create mode 100644 config/raw/destination/destination_redshift_source_spec.json
+ create mode 100644 config/raw/destination/destination_rockset_destination_spec.json
+ create mode 100644 config/raw/destination/destination_rockset_source_spec.json
+ create mode 100644 config/raw/destination/destination_s3_destination_spec.json
+ create mode 100644 config/raw/destination/destination_s3_glue_destination_spec.json
+ create mode 100644 config/raw/destination/destination_s3_glue_source_spec.json
+ create mode 100644 config/raw/destination/destination_s3_source_spec.json
+ create mode 100644 config/raw/destination/destination_scaffold_destination_python_destination_spec.json
+ create mode 100644 config/raw/destination/destination_scylla_destination_spec.json
+ create mode 100644 config/raw/destination/destination_scylla_source_spec.json
+ create mode 100644 config/raw/destination/destination_selectdb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_selectdb_source_spec.json
+ create mode 100644 config/raw/destination/destination_sftp_json_destination_spec.json
+ create mode 100644 config/raw/destination/destination_snowflake_destination_spec.json
+ create mode 100644 config/raw/destination/destination_snowflake_source_spec.json
+ create mode 100644 config/raw/destination/destination_sqlite_destination_spec.json
+ create mode 100644 config/raw/destination/destination_starburst_galaxy_destination_spec.json
+ create mode 100644 config/raw/destination/destination_starburst_galaxy_source_spec.json
+ create mode 100644 config/raw/destination/destination_teradata_destination_spec.json
+ create mode 100644 config/raw/destination/destination_teradata_source_spec.json
+ create mode 100644 config/raw/destination/destination_tidb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_tidb_source_spec.json
+ create mode 100644 config/raw/destination/destination_timeplus_destination_spec.json
+ create mode 100644 config/raw/destination/destination_typesense_destination_spec.json
+ create mode 100644 config/raw/destination/destination_vertica_destination_spec.json
+ create mode 100644 config/raw/destination/destination_vertica_source_spec.json
+ create mode 100644 config/raw/destination/destination_weaviate_destination_spec.json
+ create mode 100644 config/raw/destination/destination_xata_destination_spec.json
+ create mode 100644 config/raw/destination/destination_yugabytedb_destination_spec.json
+ create mode 100644 config/raw/destination/destination_yugabytedb_source_spec.json
+ create mode 100644 config/raw/source/airbyte_cdk_source_spec.json
+ create mode 100644 config/raw/source/destination_azure_blob_storage_source_spec.json
+ create mode 100644 config/raw/source/destination_bigquery_source_spec.json
+ create mode 100644 config/raw/source/destination_cassandra_source_spec.json
+ create mode 100644 config/raw/source/destination_clickhouse_source_spec.json
+ create mode 100644 config/raw/source/destination_csv_source_spec.json
+ create mode 100644 config/raw/source/destination_databricks_source_spec.json
+ create mode 100644 config/raw/source/destination_doris_source_spec.json
+ create mode 100644 config/raw/source/destination_dynamodb_source_spec.json
+ create mode 100644 config/raw/source/destination_e2e_test_source_spec.json
+ create mode 100644 config/raw/source/destination_elasticsearch_source_spec.json
+ create mode 100644 config/raw/source/destination_exasol_source_spec.json
+ create mode 100644 config/raw/source/destination_gcs_source_spec.json
+ create mode 100644 config/raw/source/destination_iceberg_source_spec.json
+ create mode 100644 config/raw/source/destination_kafka_source_spec.json
+ create mode 100644 config/raw/source/destination_keen_source_spec.json
+ create mode 100644 config/raw/source/destination_kinesis_source_spec.json
+ create mode 100644 config/raw/source/destination_local_json_source_spec.json
+ create mode 100644 config/raw/source/destination_mariadb_columnstore_source_spec.json
+ create mode 100644 config/raw/source/destination_mongodb_source_spec.json
+ create mode 100644 config/raw/source/destination_mqtt_source_spec.json
+ create mode 100644 config/raw/source/destination_mssql_source_spec.json
+ create mode 100644 config/raw/source/destination_mysql_source_spec.json
+ create mode 100644 config/raw/source/destination_oracle_source_spec.json
+ create mode 100644 config/raw/source/destination_postgres_source_spec.json
+ create mode 100644 config/raw/source/destination_pubsub_source_spec.json
+ create mode 100644 config/raw/source/destination_pulsar_source_spec.json
+ create mode 100644 config/raw/source/destination_r2_source_spec.json
+ create mode 100644 config/raw/source/destination_redis_source_spec.json
+ create mode 100644 config/raw/source/destination_redpanda_source_spec.json
+ create mode 100644 config/raw/source/destination_redshift_source_spec.json
+ create mode 100644 config/raw/source/destination_rockset_source_spec.json
+ create mode 100644 config/raw/source/destination_s3_glue_source_spec.json
+ create mode 100644 config/raw/source/destination_s3_source_spec.json
+ create mode 100644 config/raw/source/destination_scylla_source_spec.json
+ create mode 100644 config/raw/source/destination_selectdb_source_spec.json
+ create mode 100644 config/raw/source/destination_snowflake_source_spec.json
+ create mode 100644 config/raw/source/destination_starburst_galaxy_source_spec.json
+ create mode 100644 config/raw/source/destination_teradata_source_spec.json
+ create mode 100644 config/raw/source/destination_tidb_source_spec.json
+ create mode 100644 config/raw/source/destination_vertica_source_spec.json
+ create mode 100644 config/raw/source/destination_yugabytedb_source_spec.json
+ create mode 100644 config/raw/source/source_activecampaign_source_spec.json
+ create mode 100644 config/raw/source/source_activecampaign_source_spec.yaml
+ create mode 100644 config/raw/source/source_adjust_source_spec.json
+ create mode 100644 config/raw/source/source_adjust_source_spec.yaml
+ create mode 100644 config/raw/source/source_aha_source_spec.json
+ create mode 100644 config/raw/source/source_aha_source_spec.yaml
+ create mode 100644 config/raw/source/source_aircall_source_spec.json
+ create mode 100644 config/raw/source/source_aircall_source_spec.yaml
+ create mode 100644 config/raw/source/source_airtable_source_spec.json
+ create mode 100644 config/raw/source/source_alpha_vantage_source_spec.json
+ create mode 100644 config/raw/source/source_alpha_vantage_source_spec.yaml
+ create mode 100644 config/raw/source/source_amazon_ads_source_spec.json
+ create mode 100644 config/raw/source/source_amazon_ads_source_spec.yaml
+ create mode 100644 config/raw/source/source_amazon_seller_partner_source_spec.json
+ create mode 100644 config/raw/source/source_amazon_sqs_source_spec.json
+ create mode 100644 config/raw/source/source_amplitude_source_spec.json
+ create mode 100644 config/raw/source/source_amplitude_source_spec.yaml
+ create mode 100644 config/raw/source/source_apify_dataset_source_spec.json
+ create mode 100644 config/raw/source/source_apify_dataset_source_spec.yaml
+ create mode 100644 config/raw/source/source_appfollow_source_spec.json
+ create mode 100644 config/raw/source/source_appfollow_source_spec.yaml
+ create mode 100644 config/raw/source/source_apple_search_ads_source_spec.json
+ create mode 100644 config/raw/source/source_apple_search_ads_source_spec.yaml
+ create mode 100644 config/raw/source/source_appsflyer_source_spec.json
+ create mode 100644 config/raw/source/source_appstore_singer_source_spec.json
+ create mode 100644 config/raw/source/source_asana_source_spec.json
+ create mode 100644 config/raw/source/source_ashby_source_spec.json
+ create mode 100644 config/raw/source/source_ashby_source_spec.yaml
+ create mode 100644 config/raw/source/source_auth0_source_spec.json
+ create mode 100644 config/raw/source/source_auth0_source_spec.yaml
+ create mode 100644 config/raw/source/source_aws_cloudtrail_source_spec.json
+ create mode 100644 config/raw/source/source_azure_blob_storage_source_spec.json
+ create mode 100644 config/raw/source/source_azure_table_source_spec.json
+ create mode 100644 config/raw/source/source_babelforce_source_spec.json
+ create mode 100644 config/raw/source/source_bamboo_hr_source_spec.json
+ create mode 100644 config/raw/source/source_bigcommerce_source_spec.json
+ create mode 100644 config/raw/source/source_bigquery_source_spec.json
+ create mode 100644 config/raw/source/source_bing_ads_source_spec.json
+ create mode 100644 config/raw/source/source_braintree_source_spec.json
+ create mode 100644 config/raw/source/source_braze_source_spec.json
+ create mode 100644 config/raw/source/source_braze_source_spec.yaml
+ create mode 100644 config/raw/source/source_breezometer_source_spec.json
+ create mode 100644 config/raw/source/source_breezometer_source_spec.yaml
+ create mode 100644 config/raw/source/source_callrail_source_spec.json
+ create mode 100644 config/raw/source/source_callrail_source_spec.yaml
+ create mode 100644 config/raw/source/source_captain_data_source_spec.json
+ create mode 100644 config/raw/source/source_cart_source_spec.json
+ create mode 100644 config/raw/source/source_chargebee_source_spec.json
+ create mode 100644 config/raw/source/source_chargebee_source_spec.yaml
+ create mode 100644 config/raw/source/source_chargify_source_spec.json
+ create mode 100644 config/raw/source/source_chartmogul_source_spec.json
+ create mode 100644 config/raw/source/source_chartmogul_source_spec.yaml
+ create mode 100644 config/raw/source/source_clickhouse_source_spec.json
+ create mode 100644 config/raw/source/source_clickup_api_source_spec.json
+ create mode 100644 config/raw/source/source_clickup_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_clockify_source_spec.json
+ create mode 100644 config/raw/source/source_clockify_source_spec.yaml
+ create mode 100644 config/raw/source/source_close_com_source_spec.json
+ create mode 100644 config/raw/source/source_cockroachdb_source_spec.json
+ create mode 100644 config/raw/source/source_coda_source_spec.json
+ create mode 100644 config/raw/source/source_coda_source_spec.yaml
+ create mode 100644 config/raw/source/source_coin_api_source_spec.json
+ create mode 100644 config/raw/source/source_coin_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_coingecko_coins_source_spec.json
+ create mode 100644 config/raw/source/source_coingecko_coins_source_spec.yaml
+ create mode 100644 config/raw/source/source_coinmarketcap_source_spec.json
+ create mode 100644 config/raw/source/source_coinmarketcap_source_spec.yaml
+ create mode 100644 config/raw/source/source_commcare_source_spec.json
+ create mode 100644 config/raw/source/source_commcare_source_spec.yaml
+ create mode 100644 config/raw/source/source_commercetools_source_spec.json
+ create mode 100644 config/raw/source/source_configcat_source_spec.json
+ create mode 100644 config/raw/source/source_configcat_source_spec.yaml
+ create mode 100644 config/raw/source/source_confluence_source_spec.json
+ create mode 100644 config/raw/source/source_convertkit_source_spec.json
+ create mode 100644 config/raw/source/source_convertkit_source_spec.yaml
+ create mode 100644 config/raw/source/source_convex_source_spec.json
+ create mode 100644 config/raw/source/source_convex_source_spec.yaml
+ create mode 100644 config/raw/source/source_copper_source_spec.json
+ create mode 100644 config/raw/source/source_copper_source_spec.yaml
+ create mode 100644 config/raw/source/source_courier_source_spec.json
+ create mode 100644 config/raw/source/source_courier_source_spec.yaml
+ create mode 100644 config/raw/source/source_customer_io_source_spec.json
+ create mode 100644 config/raw/source/source_customer_io_source_spec.yaml
+ create mode 100644 config/raw/source/source_datadog_source_spec.json
+ create mode 100644 config/raw/source/source_datadog_source_spec.yaml
+ create mode 100644 config/raw/source/source_datascope_source_spec.json
+ create mode 100644 config/raw/source/source_datascope_source_spec.yaml
+ create mode 100644 config/raw/source/source_db2_source_spec.json
+ create mode 100644 config/raw/source/source_delighted_source_spec.json
+ create mode 100644 config/raw/source/source_dixa_source_spec.json
+ create mode 100644 config/raw/source/source_dockerhub_source_spec.json
+ create mode 100644 config/raw/source/source_dremio_source_spec.json
+ create mode 100644 config/raw/source/source_drift_source_spec.json
+ create mode 100644 config/raw/source/source_drift_source_spec.yaml
+ create mode 100644 config/raw/source/source_dv_360_source_spec.json
+ create mode 100644 config/raw/source/source_dynamodb_source_spec.json
+ create mode 100644 config/raw/source/source_e2e_test_source_spec.json
+ create mode 100644 config/raw/source/source_elasticsearch_source_spec.json
+ create mode 100644 config/raw/source/source_emailoctopus_source_spec.json
+ create mode 100644 config/raw/source/source_emailoctopus_source_spec.yaml
+ create mode 100644 config/raw/source/source_everhour_source_spec.json
+ create mode 100644 config/raw/source/source_everhour_source_spec.yaml
+ create mode 100644 config/raw/source/source_exchange_rates_source_spec.json
+ create mode 100644 config/raw/source/source_exchange_rates_source_spec.yaml
+ create mode 100644 config/raw/source/source_facebook_marketing_source_spec.json
+ create mode 100644 config/raw/source/source_facebook_pages_source_spec.json
+ create mode 100644 config/raw/source/source_facebook_pages_source_spec.yaml
+ create mode 100644 config/raw/source/source_faker_source_spec.json
+ create mode 100644 config/raw/source/source_fastbill_source_spec.json
+ create mode 100644 config/raw/source/source_fauna_source_spec.json
+ create mode 100644 config/raw/source/source_fauna_source_spec.yaml
+ create mode 100644 config/raw/source/source_file_secure_source_spec.json
+ create mode 100644 config/raw/source/source_file_source_spec.json
+ create mode 100644 config/raw/source/source_firebase_realtime_database_source_spec.json
+ create mode 100644 config/raw/source/source_firebase_realtime_database_source_spec.yaml
+ create mode 100644 config/raw/source/source_firebolt_source_spec.json
+ create mode 100644 config/raw/source/source_flexport_source_spec.json
+ create mode 100644 config/raw/source/source_freshcaller_source_spec.json
+ create mode 100644 config/raw/source/source_freshdesk_source_spec.json
+ create mode 100644 config/raw/source/source_freshsales_source_spec.json
+ create mode 100644 config/raw/source/source_freshservice_source_spec.json
+ create mode 100644 config/raw/source/source_freshservice_source_spec.yaml
+ create mode 100644 config/raw/source/source_fullstory_source_spec.json
+ create mode 100644 config/raw/source/source_fullstory_source_spec.yaml
+ create mode 100644 config/raw/source/source_gainsight_px_source_spec.json
+ create mode 100644 config/raw/source/source_gainsight_px_source_spec.yaml
+ create mode 100644 config/raw/source/source_gcs_source_spec.json
+ create mode 100644 config/raw/source/source_gcs_source_spec.yaml
+ create mode 100644 config/raw/source/source_genesys_source_spec.json
+ create mode 100644 config/raw/source/source_getlago_source_spec.json
+ create mode 100644 config/raw/source/source_getlago_source_spec.yaml
+ create mode 100644 config/raw/source/source_github_source_spec.json
+ create mode 100644 config/raw/source/source_gitlab_source_spec.json
+ create mode 100644 config/raw/source/source_glassfrog_source_spec.json
+ create mode 100644 config/raw/source/source_glassfrog_source_spec.yaml
+ create mode 100644 config/raw/source/source_gnews_source_spec.json
+ create mode 100644 config/raw/source/source_gnews_source_spec.yaml
+ create mode 100644 config/raw/source/source_gocardless_source_spec.json
+ create mode 100644 config/raw/source/source_gocardless_source_spec.yaml
+ create mode 100644 config/raw/source/source_gong_source_spec.json
+ create mode 100644 config/raw/source/source_gong_source_spec.yaml
+ create mode 100644 config/raw/source/source_google_ads_source_spec.json
+ create mode 100644 config/raw/source/source_google_analytics_data_api_source_spec.json
+ create mode 100644 config/raw/source/source_google_analytics_v4_source_spec.json
+ create mode 100644 config/raw/source/source_google_directory_source_spec.json
+ create mode 100644 config/raw/source/source_google_pagespeed_insights_source_spec.json
+ create mode 100644 config/raw/source/source_google_pagespeed_insights_source_spec.yaml
+ create mode 100644 config/raw/source/source_google_search_console_source_spec.json
+ create mode 100644 config/raw/source/source_google_sheets_source_spec.json
+ create mode 100644 config/raw/source/source_google_sheets_source_spec.yaml
+ create mode 100644 config/raw/source/source_google_webfonts_source_spec.json
+ create mode 100644 config/raw/source/source_google_webfonts_source_spec.yaml
+ create mode 100644 config/raw/source/source_google_workspace_admin_reports_source_spec.json
+ create mode 100644 config/raw/source/source_greenhouse_source_spec.json
+ create mode 100644 config/raw/source/source_gridly_source_spec.json
+ create mode 100644 config/raw/source/source_gridly_source_spec.yaml
+ create mode 100644 config/raw/source/source_gutendex_source_spec.json
+ create mode 100644 config/raw/source/source_gutendex_source_spec.yaml
+ create mode 100644 config/raw/source/source_harvest_source_spec.json
+ create mode 100644 config/raw/source/source_hellobaton_source_spec.json
+ create mode 100644 config/raw/source/source_hubplanner_source_spec.json
+ create mode 100644 config/raw/source/source_hubspot_source_spec.json
+ create mode 100644 config/raw/source/source_hubspot_source_spec.yaml
+ create mode 100644 config/raw/source/source_insightly_source_spec.json
+ create mode 100644 config/raw/source/source_instagram_source_spec.json
+ create mode 100644 config/raw/source/source_instatus_source_spec.json
+ create mode 100644 config/raw/source/source_instatus_source_spec.yaml
+ create mode 100644 config/raw/source/source_intercom_source_spec.json
+ create mode 100644 config/raw/source/source_intruder_source_spec.json
+ create mode 100644 config/raw/source/source_intruder_source_spec.yaml
+ create mode 100644 config/raw/source/source_ip2whois_source_spec.json
+ create mode 100644 config/raw/source/source_ip2whois_source_spec.yaml
+ create mode 100644 config/raw/source/source_iterable_source_spec.json
+ create mode 100644 config/raw/source/source_jdbc_source_spec.json
+ create mode 100644 config/raw/source/source_jira_source_spec.json
+ create mode 100644 config/raw/source/source_k6_cloud_source_spec.json
+ create mode 100644 config/raw/source/source_k6_cloud_source_spec.yaml
+ create mode 100644 config/raw/source/source_kafka_source_spec.json
+ create mode 100644 config/raw/source/source_klarna_source_spec.json
+ create mode 100644 config/raw/source/source_klarna_source_spec.yaml
+ create mode 100644 config/raw/source/source_klaviyo_source_spec.json
+ create mode 100644 config/raw/source/source_kustomer_singer_source_spec.json
+ create mode 100644 config/raw/source/source_kyriba_source_spec.json
+ create mode 100644 config/raw/source/source_kyve_source_spec.json
+ create mode 100644 config/raw/source/source_kyve_source_spec.yaml
+ create mode 100644 config/raw/source/source_launchdarkly_source_spec.json
+ create mode 100644 config/raw/source/source_launchdarkly_source_spec.yaml
+ create mode 100644 config/raw/source/source_lemlist_source_spec.json
+ create mode 100644 config/raw/source/source_lever_hiring_source_spec.json
+ create mode 100644 config/raw/source/source_linkedin_ads_source_spec.json
+ create mode 100644 config/raw/source/source_linkedin_pages_source_spec.json
+ create mode 100644 config/raw/source/source_linnworks_source_spec.json
+ create mode 100644 config/raw/source/source_lokalise_source_spec.json
+ create mode 100644 config/raw/source/source_lokalise_source_spec.yaml
+ create mode 100644 config/raw/source/source_looker_source_spec.json
+ create mode 100644 config/raw/source/source_mailchimp_source_spec.json
+ create mode 100644 config/raw/source/source_mailerlite_source_spec.json
+ create mode 100644 config/raw/source/source_mailerlite_source_spec.yaml
+ create mode 100644 config/raw/source/source_mailersend_source_spec.json
+ create mode 100644 config/raw/source/source_mailersend_source_spec.yaml
+ create mode 100644 config/raw/source/source_mailgun_source_spec.json
+ create mode 100644 config/raw/source/source_mailgun_source_spec.yaml
+ create mode 100644 config/raw/source/source_mailjet_mail_source_spec.json
+ create mode 100644 config/raw/source/source_mailjet_mail_source_spec.yaml
+ create mode 100644 config/raw/source/source_mailjet_sms_source_spec.json
+ create mode 100644 config/raw/source/source_mailjet_sms_source_spec.yaml
+ create mode 100644 config/raw/source/source_marketo_source_spec.json
+ create mode 100644 config/raw/source/source_merge_source_spec.json
+ create mode 100644 config/raw/source/source_merge_source_spec.yaml
+ create mode 100644 config/raw/source/source_metabase_source_spec.json
+ create mode 100644 config/raw/source/source_metabase_source_spec.yaml
+ create mode 100644 config/raw/source/source_microsoft_dataverse_source_spec.json
+ create mode 100644 config/raw/source/source_microsoft_dataverse_source_spec.yaml
+ create mode 100644 config/raw/source/source_microsoft_teams_source_spec.json
+ create mode 100644 config/raw/source/source_mixpanel_source_spec.json
+ create mode 100644 config/raw/source/source_monday_source_spec.json
+ create mode 100644 config/raw/source/source_mongodb_internal_poc_source_spec.json
+ create mode 100644 config/raw/source/source_mongodb_source_spec.json
+ create mode 100644 config/raw/source/source_mongodb_v2_source_spec.json
+ create mode 100644 config/raw/source/source_mssql_source_spec.json
+ create mode 100644 config/raw/source/source_my_hours_source_spec.json
+ create mode 100644 config/raw/source/source_mysql_source_spec.json
+ create mode 100644 config/raw/source/source_n8n_source_spec.json
+ create mode 100644 config/raw/source/source_n8n_source_spec.yaml
+ create mode 100644 config/raw/source/source_nasa_source_spec.json
+ create mode 100644 config/raw/source/source_nasa_source_spec.yaml
+ create mode 100644 config/raw/source/source_netsuite_source_spec.json
+ create mode 100644 config/raw/source/source_netsuite_source_spec.yaml
+ create mode 100644 config/raw/source/source_news_api_source_spec.json
+ create mode 100644 config/raw/source/source_news_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_newsdata_source_spec.json
+ create mode 100644 config/raw/source/source_newsdata_source_spec.yaml
+ create mode 100644 config/raw/source/source_notion_source_spec.json
+ create mode 100644 config/raw/source/source_nytimes_source_spec.json
+ create mode 100644 config/raw/source/source_nytimes_source_spec.yaml
+ create mode 100644 config/raw/source/source_okta_source_spec.json
+ create mode 100644 config/raw/source/source_omnisend_source_spec.json
+ create mode 100644 config/raw/source/source_omnisend_source_spec.yaml
+ create mode 100644 config/raw/source/source_onesignal_source_spec.json
+ create mode 100644 config/raw/source/source_onesignal_source_spec.yaml
+ create mode 100644 config/raw/source/source_open_exchange_rates_source_spec.json
+ create mode 100644 config/raw/source/source_open_exchange_rates_source_spec.yaml
+ create mode 100644 config/raw/source/source_openweather_source_spec.json
+ create mode 100644 config/raw/source/source_opsgenie_source_spec.json
+ create mode 100644 config/raw/source/source_opsgenie_source_spec.yaml
+ create mode 100644 config/raw/source/source_oracle_source_spec.json
+ create mode 100644 config/raw/source/source_orb_source_spec.json
+ create mode 100644 config/raw/source/source_orbit_source_spec.json
+ create mode 100644 config/raw/source/source_orbit_source_spec.yaml
+ create mode 100644 config/raw/source/source_oura_source_spec.json
+ create mode 100644 config/raw/source/source_oura_source_spec.yaml
+ create mode 100644 config/raw/source/source_outbrain_amplify_source_spec.json
+ create mode 100644 config/raw/source/source_outbrain_amplify_source_spec.yaml
+ create mode 100644 config/raw/source/source_outreach_source_spec.json
+ create mode 100644 config/raw/source/source_pardot_source_spec.json
+ create mode 100644 config/raw/source/source_partnerstack_source_spec.json
+ create mode 100644 config/raw/source/source_partnerstack_source_spec.yaml
+ create mode 100644 config/raw/source/source_paypal_transaction_source_spec.json
+ create mode 100644 config/raw/source/source_paystack_source_spec.json
+ create mode 100644 config/raw/source/source_pendo_source_spec.json
+ create mode 100644 config/raw/source/source_pendo_source_spec.yaml
+ create mode 100644 config/raw/source/source_persistiq_source_spec.json
+ create mode 100644 config/raw/source/source_pexels_api_source_spec.json
+ create mode 100644 config/raw/source/source_pexels_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_pinterest_source_spec.json
+ create mode 100644 config/raw/source/source_pipedrive_source_spec.json
+ create mode 100644 config/raw/source/source_pivotal_tracker_source_spec.json
+ create mode 100644 config/raw/source/source_plaid_source_spec.json
+ create mode 100644 config/raw/source/source_plausible_source_spec.json
+ create mode 100644 config/raw/source/source_plausible_source_spec.yaml
+ create mode 100644 config/raw/source/source_pocket_source_spec.json
+ create mode 100644 config/raw/source/source_pocket_source_spec.yaml
+ create mode 100644 config/raw/source/source_pokeapi_source_spec.json
+ create mode 100644 config/raw/source/source_polygon_stock_api_source_spec.json
+ create mode 100644 config/raw/source/source_polygon_stock_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_postgres_source_spec.json
+ create mode 100644 config/raw/source/source_postgres_strict_encrypt_source_spec.json
+ create mode 100644 config/raw/source/source_posthog_source_spec.json
+ create mode 100644 config/raw/source/source_postmarkapp_source_spec.json
+ create mode 100644 config/raw/source/source_postmarkapp_source_spec.yaml
+ create mode 100644 config/raw/source/source_prestashop_source_spec.json
+ create mode 100644 config/raw/source/source_prestashop_source_spec.yaml
+ create mode 100644 config/raw/source/source_primetric_source_spec.json
+ create mode 100644 config/raw/source/source_primetric_source_spec.yaml
+ create mode 100644 config/raw/source/source_public_apis_source_spec.json
+ create mode 100644 config/raw/source/source_public_apis_source_spec.yaml
+ create mode 100644 config/raw/source/source_punk_api_source_spec.json
+ create mode 100644 config/raw/source/source_punk_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_pypi_source_spec.json
+ create mode 100644 config/raw/source/source_pypi_source_spec.yaml
+ create mode 100644 config/raw/source/source_python_http_tutorial_source_spec.json
+ create mode 100644 config/raw/source/source_qonto_source_spec.json
+ create mode 100644 config/raw/source/source_qonto_source_spec.yaml
+ create mode 100644 config/raw/source/source_qualaroo_source_spec.json
+ create mode 100644 config/raw/source/source_quickbooks_source_spec.json
+ create mode 100644 config/raw/source/source_railz_source_spec.json
+ create mode 100644 config/raw/source/source_railz_source_spec.yaml
+ create mode 100644 config/raw/source/source_rd_station_marketing_source_spec.json
+ create mode 100644 config/raw/source/source_recharge_source_spec.json
+ create mode 100644 config/raw/source/source_recreation_source_spec.json
+ create mode 100644 config/raw/source/source_recreation_source_spec.yaml
+ create mode 100644 config/raw/source/source_recruitee_source_spec.json
+ create mode 100644 config/raw/source/source_recruitee_source_spec.yaml
+ create mode 100644 config/raw/source/source_recurly_source_spec.json
+ create mode 100644 config/raw/source/source_redshift_source_spec.json
+ create mode 100644 config/raw/source/source_reply_io_source_spec.json
+ create mode 100644 config/raw/source/source_reply_io_source_spec.yaml
+ create mode 100644 config/raw/source/source_retently_source_spec.json
+ create mode 100644 config/raw/source/source_retently_source_spec.yaml
+ create mode 100644 config/raw/source/source_ringcentral_source_spec.json
+ create mode 100644 config/raw/source/source_ringcentral_source_spec.yaml
+ create mode 100644 config/raw/source/source_rki_covid_source_spec.json
+ create mode 100644 config/raw/source/source_rocket_chat_source_spec.json
+ create mode 100644 config/raw/source/source_rocket_chat_source_spec.yaml
+ create mode 100644 config/raw/source/source_rss_source_spec.json
+ create mode 100644 config/raw/source/source_rss_source_spec.yaml
+ create mode 100644 config/raw/source/source_s3_source_spec.json
+ create mode 100644 config/raw/source/source_salesforce_source_spec.json
+ create mode 100644 config/raw/source/source_salesforce_source_spec.yaml
+ create mode 100644 config/raw/source/source_salesloft_source_spec.json
+ create mode 100644 config/raw/source/source_sap_fieldglass_source_spec.json
+ create mode 100644 config/raw/source/source_sap_fieldglass_source_spec.yaml
+ create mode 100644 config/raw/source/source_scaffold_java_jdbc_source_spec.json
+ create mode 100644 config/raw/source/source_scaffold_source_http_source_spec.json
+ create mode 100644 config/raw/source/source_scaffold_source_http_source_spec.yaml
+ create mode 100644 config/raw/source/source_scaffold_source_python_source_spec.json
+ create mode 100644 config/raw/source/source_scaffold_source_python_source_spec.yaml
+ create mode 100644 config/raw/source/source_search_metrics_source_spec.json
+ create mode 100644 config/raw/source/source_secoda_source_spec.json
+ create mode 100644 config/raw/source/source_secoda_source_spec.yaml
+ create mode 100644 config/raw/source/source_sendgrid_source_spec.json
+ create mode 100644 config/raw/source/source_sendinblue_source_spec.json
+ create mode 100644 config/raw/source/source_sendinblue_source_spec.yaml
+ create mode 100644 config/raw/source/source_senseforce_source_spec.json
+ create mode 100644 config/raw/source/source_senseforce_source_spec.yaml
+ create mode 100644 config/raw/source/source_sentry_source_spec.json
+ create mode 100644 config/raw/source/source_serpstat_source_spec.json
+ create mode 100644 config/raw/source/source_serpstat_source_spec.yaml
+ create mode 100644 config/raw/source/source_sftp_bulk_source_spec.json
+ create mode 100644 config/raw/source/source_sftp_source_spec.json
+ create mode 100644 config/raw/source/source_shopify_source_spec.json
+ create mode 100644 config/raw/source/source_shortio_source_spec.json
+ create mode 100644 config/raw/source/source_shortio_source_spec.yaml
+ create mode 100644 config/raw/source/source_slack_source_spec.json
+ create mode 100644 config/raw/source/source_smaily_source_spec.json
+ create mode 100644 config/raw/source/source_smaily_source_spec.yaml
+ create mode 100644 config/raw/source/source_smartengage_source_spec.json
+ create mode 100644 config/raw/source/source_smartengage_source_spec.yaml
+ create mode 100644 config/raw/source/source_smartsheets_source_spec.json
+ create mode 100644 config/raw/source/source_snapchat_marketing_source_spec.json
+ create mode 100644 config/raw/source/source_snowflake_source_spec.json
+ create mode 100644 config/raw/source/source_sonar_cloud_source_spec.json
+ create mode 100644 config/raw/source/source_sonar_cloud_source_spec.yaml
+ create mode 100644 config/raw/source/source_spacex_api_source_spec.json
+ create mode 100644 config/raw/source/source_spacex_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_square_source_spec.json
+ create mode 100644 config/raw/source/source_square_source_spec.yaml
+ create mode 100644 config/raw/source/source_statuspage_source_spec.json
+ create mode 100644 config/raw/source/source_statuspage_source_spec.yaml
+ create mode 100644 config/raw/source/source_stock_ticker_api_tutorial_source_spec.json
+ create mode 100644 config/raw/source/source_strava_source_spec.json
+ create mode 100644 config/raw/source/source_stripe_source_spec.json
+ create mode 100644 config/raw/source/source_stripe_source_spec.yaml
+ create mode 100644 config/raw/source/source_survey_sparrow_source_spec.json
+ create mode 100644 config/raw/source/source_survey_sparrow_source_spec.yaml
+ create mode 100644 config/raw/source/source_surveycto_source_spec.json
+ create mode 100644 config/raw/source/source_surveycto_source_spec.yaml
+ create mode 100644 config/raw/source/source_surveymonkey_source_spec.json
+ create mode 100644 config/raw/source/source_talkdesk_explore_source_spec.json
+ create mode 100644 config/raw/source/source_tempo_source_spec.json
+ create mode 100644 config/raw/source/source_teradata_source_spec.json
+ create mode 100644 config/raw/source/source_the_guardian_api_source_spec.json
+ create mode 100644 config/raw/source/source_the_guardian_api_source_spec.yaml
+ create mode 100644 config/raw/source/source_tidb_source_spec.json
+ create mode 100644 config/raw/source/source_tiktok_marketing_source_spec.json
+ create mode 100644 config/raw/source/source_timely_source_spec.json
+ create mode 100644 config/raw/source/source_tmdb_source_spec.json
+ create mode 100644 config/raw/source/source_tmdb_source_spec.yaml
+ create mode 100644 config/raw/source/source_todoist_source_spec.json
+ create mode 100644 config/raw/source/source_todoist_source_spec.yaml
+ create mode 100644 config/raw/source/source_toggl_source_spec.json
+ create mode 100644 config/raw/source/source_toggl_source_spec.yaml
+ create mode 100644 config/raw/source/source_tplcentral_source_spec.json
+ create mode 100644 config/raw/source/source_trello_source_spec.json
+ create mode 100644 config/raw/source/source_trustpilot_source_spec.json
+ create mode 100644 config/raw/source/source_trustpilot_source_spec.yaml
+ create mode 100644 config/raw/source/source_tvmaze_schedule_source_spec.json
+ create mode 100644 config/raw/source/source_tvmaze_schedule_source_spec.yaml
+ create mode 100644 config/raw/source/source_twilio_source_spec.json
+ create mode 100644 config/raw/source/source_twilio_taskrouter_source_spec.json
+ create mode 100644 config/raw/source/source_twilio_taskrouter_source_spec.yaml
+ create mode 100644 config/raw/source/source_twitter_source_spec.json
+ create mode 100644 config/raw/source/source_twitter_source_spec.yaml
+ create mode 100644 config/raw/source/source_tyntec_sms_source_spec.json
+ create mode 100644 config/raw/source/source_tyntec_sms_source_spec.yaml
+ create mode 100644 config/raw/source/source_typeform_source_spec.json
+ create mode 100644 config/raw/source/source_unleash_source_spec.json
+ create mode 100644 config/raw/source/source_unleash_source_spec.yaml
+ create mode 100644 config/raw/source/source_us_census_source_spec.json
+ create mode 100644 config/raw/source/source_vantage_source_spec.json
+ create mode 100644 config/raw/source/source_vantage_source_spec.yaml
+ create mode 100644 config/raw/source/source_visma_economic_source_spec.json
+ create mode 100644 config/raw/source/source_visma_economic_source_spec.yaml
+ create mode 100644 config/raw/source/source_vitally_source_spec.json
+ create mode 100644 config/raw/source/source_vitally_source_spec.yaml
+ create mode 100644 config/raw/source/source_waiteraid_source_spec.json
+ create mode 100644 config/raw/source/source_waiteraid_source_spec.yaml
+ create mode 100644 config/raw/source/source_weatherstack_source_spec.json
+ create mode 100644 config/raw/source/source_weatherstack_source_spec.yaml
+ create mode 100644 config/raw/source/source_webflow_source_spec.json
+ create mode 100644 config/raw/source/source_webflow_source_spec.yaml
+ create mode 100644 config/raw/source/source_whisky_hunter_source_spec.json
+ create mode 100644 config/raw/source/source_whisky_hunter_source_spec.yaml
+ create mode 100644 config/raw/source/source_wikipedia_pageviews_source_spec.json
+ create mode 100644 config/raw/source/source_wikipedia_pageviews_source_spec.yaml
+ create mode 100644 config/raw/source/source_woocommerce_source_spec.json
+ create mode 100644 config/raw/source/source_woocommerce_source_spec.yaml
+ create mode 100644 config/raw/source/source_workable_source_spec.json
+ create mode 100644 config/raw/source/source_workable_source_spec.yaml
+ create mode 100644 config/raw/source/source_workramp_source_spec.json
+ create mode 100644 config/raw/source/source_workramp_source_spec.yaml
+ create mode 100644 config/raw/source/source_wrike_source_spec.json
+ create mode 100644 config/raw/source/source_wrike_source_spec.yaml
+ create mode 100644 config/raw/source/source_xero_source_spec.json
+ create mode 100644 config/raw/source/source_xero_source_spec.yaml
+ create mode 100644 config/raw/source/source_xkcd_source_spec.json
+ create mode 100644 config/raw/source/source_xkcd_source_spec.yaml
+ create mode 100644 config/raw/source/source_yahoo_finance_price_source_spec.json
+ create mode 100644 config/raw/source/source_yandex_metrica_source_spec.json
+ create mode 100644 config/raw/source/source_yandex_metrica_source_spec.yaml
+ create mode 100644 config/raw/source/source_yotpo_source_spec.json
+ create mode 100644 config/raw/source/source_yotpo_source_spec.yaml
+ create mode 100644 config/raw/source/source_younium_source_spec.json
+ create mode 100644 config/raw/source/source_younium_source_spec.yaml
+ create mode 100644 config/raw/source/source_youtube_analytics_source_spec.json
+ create mode 100644 config/raw/source/source_zapier_supported_storage_source_spec.json
+ create mode 100644 config/raw/source/source_zapier_supported_storage_source_spec.yaml
+ create mode 100644 config/raw/source/source_zendesk_chat_source_spec.json
+ create mode 100644 config/raw/source/source_zendesk_sell_source_spec.json
+ create mode 100644 config/raw/source/source_zendesk_sell_source_spec.yaml
+ create mode 100644 config/raw/source/source_zendesk_sunshine_source_spec.json
+ create mode 100644 config/raw/source/source_zendesk_support_source_spec.json
+ create mode 100644 config/raw/source/source_zendesk_talk_source_spec.json
+ create mode 100644 config/raw/source/source_zenefits_source_spec.json
+ create mode 100644 config/raw/source/source_zenloop_source_spec.json
+ create mode 100644 config/raw/source/source_zoho_crm_source_spec.json
+ create mode 100644 config/raw/source/source_zoom_source_spec.json
+ create mode 100644 config/raw/source/source_zoom_source_spec.yaml
+ create mode 100644 config/raw/source/source_zuora_source_spec.json
+ create mode 100644 config/reference/destination/destination_amazon_sqs_destination_spec.json
+ create mode 100644 config/reference/destination/destination_aws_datalake_destination_spec.json
+ create mode 100644 config/reference/destination/destination_azure_blob_storage_destination_spec.json
+ create mode 100644 config/reference/destination/destination_bigquery_destination_spec.json
+ create mode 100644 config/reference/destination/destination_cassandra_destination_spec.json
+ create mode 100644 config/reference/destination/destination_clickhouse_destination_spec.json
+ create mode 100644 config/reference/destination/destination_convex_destination_spec.json
+ create mode 100644 config/reference/destination/destination_csv_destination_spec.json
+ create mode 100644 config/reference/destination/destination_cumulio_destination_spec.json
+ create mode 100644 config/reference/destination/destination_databend_destination_spec.json
+ create mode 100644 config/reference/destination/destination_databricks_destination_spec.json
+ create mode 100644 config/reference/destination/destination_doris_destination_spec.json
+ create mode 100644 config/reference/destination/destination_duckdb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_dynamodb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_e2e_test_destination_spec.json
+ create mode 100644 config/reference/destination/destination_elasticsearch_destination_spec.json
+ create mode 100644 config/reference/destination/destination_exasol_destination_spec.json
+ create mode 100644 config/reference/destination/destination_firebolt_destination_spec.json
+ create mode 100644 config/reference/destination/destination_firestore_destination_spec.json
+ create mode 100644 config/reference/destination/destination_gcs_destination_spec.json
+ create mode 100644 config/reference/destination/destination_google_sheets_destination_spec.json
+ create mode 100644 config/reference/destination/destination_iceberg_destination_spec.json
+ create mode 100644 config/reference/destination/destination_kafka_destination_spec.json
+ create mode 100644 config/reference/destination/destination_keen_destination_spec.json
+ create mode 100644 config/reference/destination/destination_kinesis_destination_spec.json
+ create mode 100644 config/reference/destination/destination_kvdb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_local_json_destination_spec.json
+ create mode 100644 config/reference/destination/destination_mariadb_columnstore_destination_spec.json
+ create mode 100644 config/reference/destination/destination_meilisearch_destination_spec.json
+ create mode 100644 config/reference/destination/destination_milvus_destination_spec.json
+ create mode 100644 config/reference/destination/destination_mongodb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_mqtt_destination_spec.json
+ create mode 100644 config/reference/destination/destination_mssql_destination_spec.json
+ create mode 100644 config/reference/destination/destination_mysql_destination_spec.json
+ create mode 100644 config/reference/destination/destination_oracle_destination_spec.json
+ create mode 100644 config/reference/destination/destination_pinecone_destination_spec.json
+ create mode 100644 config/reference/destination/destination_postgres_destination_spec.json
+ create mode 100644 config/reference/destination/destination_pubsub_destination_spec.json
+ create mode 100644 config/reference/destination/destination_pulsar_destination_spec.json
+ create mode 100644 config/reference/destination/destination_r2_destination_spec.json
+ create mode 100644 config/reference/destination/destination_rabbitmq_destination_spec.json
+ create mode 100644 config/reference/destination/destination_redis_destination_spec.json
+ create mode 100644 config/reference/destination/destination_redpanda_destination_spec.json
+ create mode 100644 config/reference/destination/destination_redshift_destination_spec.json
+ create mode 100644 config/reference/destination/destination_rockset_destination_spec.json
+ create mode 100644 config/reference/destination/destination_s3_destination_spec.json
+ create mode 100644 config/reference/destination/destination_s3_glue_destination_spec.json
+ create mode 100644 config/reference/destination/destination_scaffold_destination_python_destination_spec.js
+on
+ create mode 100644 config/reference/destination/destination_scylla_destination_spec.json
+ create mode 100644 config/reference/destination/destination_selectdb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_sftp_json_destination_spec.json
+ create mode 100644 config/reference/destination/destination_snowflake_destination_spec.json
+ create mode 100644 config/reference/destination/destination_sqlite_destination_spec.json
+ create mode 100644 config/reference/destination/destination_starburst_galaxy_destination_spec.json
+ create mode 100644 config/reference/destination/destination_teradata_destination_spec.json
+ create mode 100644 config/reference/destination/destination_tidb_destination_spec.json
+ create mode 100644 config/reference/destination/destination_timeplus_destination_spec.json
+ create mode 100644 config/reference/destination/destination_typesense_destination_spec.json
+ create mode 100644 config/reference/destination/destination_vertica_destination_spec.json
+ create mode 100644 config/reference/destination/destination_weaviate_destination_spec.json
+ create mode 100644 config/reference/destination/destination_xata_destination_spec.json
+ create mode 100644 config/reference/destination/destination_yugabytedb_destination_spec.json
+ create mode 100644 config/reference/source/source_activecampaign_source_spec.json
+ create mode 100644 config/reference/source/source_adjust_source_spec.json
+ create mode 100644 config/reference/source/source_aha_source_spec.json
+ create mode 100644 config/reference/source/source_aircall_source_spec.json
+ create mode 100644 config/reference/source/source_airtable_source_spec.json
+ create mode 100644 config/reference/source/source_alpha_vantage_source_spec.json
+ create mode 100644 config/reference/source/source_amazon_ads_source_spec.json
+ create mode 100644 config/reference/source/source_amazon_seller_partner_source_spec.json
+ create mode 100644 config/reference/source/source_amazon_sqs_source_spec.json
+ create mode 100644 config/reference/source/source_amplitude_source_spec.json
+ create mode 100644 config/reference/source/source_apify_dataset_source_spec.json
+ create mode 100644 config/reference/source/source_appfollow_source_spec.json
+ create mode 100644 config/reference/source/source_apple_search_ads_source_spec.json
+ create mode 100644 config/reference/source/source_appsflyer_source_spec.json
+ create mode 100644 config/reference/source/source_appstore_singer_source_spec.json
+ create mode 100644 config/reference/source/source_asana_source_spec.json
+ create mode 100644 config/reference/source/source_ashby_source_spec.json
+ create mode 100644 config/reference/source/source_auth0_source_spec.json
+ create mode 100644 config/reference/source/source_aws_cloudtrail_source_spec.json
+ create mode 100644 config/reference/source/source_azure_blob_storage_source_spec.json
+ create mode 100644 config/reference/source/source_azure_table_source_spec.json
+ create mode 100644 config/reference/source/source_bamboo_hr_source_spec.json
+ create mode 100644 config/reference/source/source_bigquery_source_spec.json
+ create mode 100644 config/reference/source/source_bing_ads_source_spec.json
+ create mode 100644 config/reference/source/source_braintree_source_spec.json
+ create mode 100644 config/reference/source/source_braze_source_spec.json
+ create mode 100644 config/reference/source/source_breezometer_source_spec.json
+ create mode 100644 config/reference/source/source_callrail_source_spec.json
+ create mode 100644 config/reference/source/source_cart_source_spec.json
+ create mode 100644 config/reference/source/source_chargebee_source_spec.json
+ create mode 100644 config/reference/source/source_chartmogul_source_spec.json
+ create mode 100644 config/reference/source/source_clickhouse_source_spec.json
+ create mode 100644 config/reference/source/source_clickup_api_source_spec.json
+ create mode 100644 config/reference/source/source_clockify_source_spec.json
+ create mode 100644 config/reference/source/source_close_com_source_spec.json
+ create mode 100644 config/reference/source/source_cockroachdb_source_spec.json
+ create mode 100644 config/reference/source/source_coda_source_spec.json
+ create mode 100644 config/reference/source/source_coin_api_source_spec.json
+ create mode 100644 config/reference/source/source_coingecko_coins_source_spec.json
+ create mode 100644 config/reference/source/source_coinmarketcap_source_spec.json
+ create mode 100644 config/reference/source/source_commcare_source_spec.json
+ create mode 100644 config/reference/source/source_configcat_source_spec.json
+ create mode 100644 config/reference/source/source_convertkit_source_spec.json
+ create mode 100644 config/reference/source/source_convex_source_spec.json
+ create mode 100644 config/reference/source/source_copper_source_spec.json
+ create mode 100644 config/reference/source/source_courier_source_spec.json
+ create mode 100644 config/reference/source/source_customer_io_source_spec.json
+ create mode 100644 config/reference/source/source_datadog_source_spec.json
+ create mode 100644 config/reference/source/source_datascope_source_spec.json
+ create mode 100644 config/reference/source/source_db2_source_spec.json
+ create mode 100644 config/reference/source/source_delighted_source_spec.json
+ create mode 100644 config/reference/source/source_dixa_source_spec.json
+ create mode 100644 config/reference/source/source_drift_source_spec.json
+ create mode 100644 config/reference/source/source_dv_360_source_spec.json
+ create mode 100644 config/reference/source/source_dynamodb_source_spec.json
+ create mode 100644 config/reference/source/source_e2e_test_source_spec.json
+ create mode 100644 config/reference/source/source_elasticsearch_source_spec.json
+ create mode 100644 config/reference/source/source_emailoctopus_source_spec.json
+ create mode 100644 config/reference/source/source_everhour_source_spec.json
+ create mode 100644 config/reference/source/source_exchange_rates_source_spec.json
+ create mode 100644 config/reference/source/source_facebook_marketing_source_spec.json
+ create mode 100644 config/reference/source/source_facebook_pages_source_spec.json
+ create mode 100644 config/reference/source/source_faker_source_spec.json
+ create mode 100644 config/reference/source/source_fauna_source_spec.json
+ create mode 100644 config/reference/source/source_file_secure_source_spec.json
+ create mode 100644 config/reference/source/source_file_source_spec.json
+ create mode 100644 config/reference/source/source_firebase_realtime_database_source_spec.json
+ create mode 100644 config/reference/source/source_firebolt_source_spec.json
+ create mode 100644 config/reference/source/source_freshcaller_source_spec.json
+ create mode 100644 config/reference/source/source_freshdesk_source_spec.json
+ create mode 100644 config/reference/source/source_freshsales_source_spec.json
+ create mode 100644 config/reference/source/source_freshservice_source_spec.json
+ create mode 100644 config/reference/source/source_fullstory_source_spec.json
+ create mode 100644 config/reference/source/source_gainsight_px_source_spec.json
+ create mode 100644 config/reference/source/source_gcs_source_spec.json
+ create mode 100644 config/reference/source/source_genesys_source_spec.json
+ create mode 100644 config/reference/source/source_getlago_source_spec.json
+ create mode 100644 config/reference/source/source_github_source_spec.json
+ create mode 100644 config/reference/source/source_gitlab_source_spec.json
+ create mode 100644 config/reference/source/source_gnews_source_spec.json
+ create mode 100644 config/reference/source/source_gocardless_source_spec.json
+ create mode 100644 config/reference/source/source_gong_source_spec.json
+ create mode 100644 config/reference/source/source_google_ads_source_spec.json
+ create mode 100644 config/reference/source/source_google_analytics_data_api_source_spec.json
+ create mode 100644 config/reference/source/source_google_analytics_v4_source_spec.json
+ create mode 100644 config/reference/source/source_google_directory_source_spec.json
+ create mode 100644 config/reference/source/source_google_pagespeed_insights_source_spec.json
+ create mode 100644 config/reference/source/source_google_search_console_source_spec.json
+ create mode 100644 config/reference/source/source_google_sheets_source_spec.json
+ create mode 100644 config/reference/source/source_google_webfonts_source_spec.json
+ create mode 100644 config/reference/source/source_google_workspace_admin_reports_source_spec.json
+ create mode 100644 config/reference/source/source_greenhouse_source_spec.json
+ create mode 100644 config/reference/source/source_gridly_source_spec.json
+ create mode 100644 config/reference/source/source_gutendex_source_spec.json
+ create mode 100644 config/reference/source/source_harvest_source_spec.json
+ create mode 100644 config/reference/source/source_hubspot_source_spec.json
+ create mode 100644 config/reference/source/source_insightly_source_spec.json
+ create mode 100644 config/reference/source/source_instagram_source_spec.json
+ create mode 100644 config/reference/source/source_instatus_source_spec.json
+ create mode 100644 config/reference/source/source_intercom_source_spec.json
+ create mode 100644 config/reference/source/source_intruder_source_spec.json
+ create mode 100644 config/reference/source/source_ip2whois_source_spec.json
+ create mode 100644 config/reference/source/source_iterable_source_spec.json
+ create mode 100644 config/reference/source/source_jira_source_spec.json
+ create mode 100644 config/reference/source/source_k6_cloud_source_spec.json
+ create mode 100644 config/reference/source/source_kafka_source_spec.json
+ create mode 100644 config/reference/source/source_klarna_source_spec.json
+ create mode 100644 config/reference/source/source_klaviyo_source_spec.json
+ create mode 100644 config/reference/source/source_kustomer_singer_source_spec.json
+ create mode 100644 config/reference/source/source_kyriba_source_spec.json
+ create mode 100644 config/reference/source/source_kyve_source_spec.json
+ create mode 100644 config/reference/source/source_launchdarkly_source_spec.json
+ create mode 100644 config/reference/source/source_lever_hiring_source_spec.json
+ create mode 100644 config/reference/source/source_linkedin_ads_source_spec.json
+ create mode 100644 config/reference/source/source_linkedin_pages_source_spec.json
+ create mode 100644 config/reference/source/source_linnworks_source_spec.json
+ create mode 100644 config/reference/source/source_lokalise_source_spec.json
+ create mode 100644 config/reference/source/source_looker_source_spec.json
+ create mode 100644 config/reference/source/source_mailchimp_source_spec.json
+ create mode 100644 config/reference/source/source_mailerlite_source_spec.json
+ create mode 100644 config/reference/source/source_mailersend_source_spec.json
+ create mode 100644 config/reference/source/source_mailgun_source_spec.json
+ create mode 100644 config/reference/source/source_mailjet_mail_source_spec.json
+ create mode 100644 config/reference/source/source_mailjet_sms_source_spec.json
+ create mode 100644 config/reference/source/source_marketo_source_spec.json
+ create mode 100644 config/reference/source/source_merge_source_spec.json
+ create mode 100644 config/reference/source/source_metabase_source_spec.json
+ create mode 100644 config/reference/source/source_microsoft_dataverse_source_spec.json
+ create mode 100644 config/reference/source/source_microsoft_teams_source_spec.json
+ create mode 100644 config/reference/source/source_mixpanel_source_spec.json
+ create mode 100644 config/reference/source/source_monday_source_spec.json
+ create mode 100644 config/reference/source/source_mongodb_source_spec.json
+ create mode 100644 config/reference/source/source_mongodb_v2_source_spec.json
+ create mode 100644 config/reference/source/source_mssql_source_spec.json
+ create mode 100644 config/reference/source/source_my_hours_source_spec.json
+ create mode 100644 config/reference/source/source_mysql_source_spec.json
+ create mode 100644 config/reference/source/source_n8n_source_spec.json
+ create mode 100644 config/reference/source/source_nasa_source_spec.json
+ create mode 100644 config/reference/source/source_netsuite_source_spec.json
+ create mode 100644 config/reference/source/source_news_api_source_spec.json
+ create mode 100644 config/reference/source/source_newsdata_source_spec.json
+ create mode 100644 config/reference/source/source_notion_source_spec.json
+ create mode 100644 config/reference/source/source_nytimes_source_spec.json
+ create mode 100644 config/reference/source/source_okta_source_spec.json
+ create mode 100644 config/reference/source/source_omnisend_source_spec.json
+ create mode 100644 config/reference/source/source_onesignal_source_spec.json
+ create mode 100644 config/reference/source/source_open_exchange_rates_source_spec.json
+ create mode 100644 config/reference/source/source_opsgenie_source_spec.json
+ create mode 100644 config/reference/source/source_oracle_source_spec.json
+ create mode 100644 config/reference/source/source_orb_source_spec.json
+ create mode 100644 config/reference/source/source_orbit_source_spec.json
+ create mode 100644 config/reference/source/source_oura_source_spec.json
+ create mode 100644 config/reference/source/source_outbrain_amplify_source_spec.json
+ create mode 100644 config/reference/source/source_outreach_source_spec.json
+ create mode 100644 config/reference/source/source_pardot_source_spec.json
+ create mode 100644 config/reference/source/source_partnerstack_source_spec.json
+ create mode 100644 config/reference/source/source_paystack_source_spec.json
+ create mode 100644 config/reference/source/source_pendo_source_spec.json
+ create mode 100644 config/reference/source/source_persistiq_source_spec.json
+ create mode 100644 config/reference/source/source_pexels_api_source_spec.json
+ create mode 100644 config/reference/source/source_pinterest_source_spec.json
+ create mode 100644 config/reference/source/source_pivotal_tracker_source_spec.json
+ create mode 100644 config/reference/source/source_plausible_source_spec.json
+ create mode 100644 config/reference/source/source_pocket_source_spec.json
+ create mode 100644 config/reference/source/source_pokeapi_source_spec.json
+ create mode 100644 config/reference/source/source_polygon_stock_api_source_spec.json
+ create mode 100644 config/reference/source/source_postgres_source_spec.json
+ create mode 100644 config/reference/source/source_posthog_source_spec.json
+ create mode 100644 config/reference/source/source_postmarkapp_source_spec.json
+ create mode 100644 config/reference/source/source_prestashop_source_spec.json
+ create mode 100644 config/reference/source/source_primetric_source_spec.json
+ create mode 100644 config/reference/source/source_public_apis_source_spec.json
+ create mode 100644 config/reference/source/source_punk_api_source_spec.json
+ create mode 100644 config/reference/source/source_pypi_source_spec.json
+ create mode 100644 config/reference/source/source_python_http_tutorial_source_spec.json
+ create mode 100644 config/reference/source/source_qonto_source_spec.json
+ create mode 100644 config/reference/source/source_qualaroo_source_spec.json
+ create mode 100644 config/reference/source/source_quickbooks_source_spec.json
+ create mode 100644 config/reference/source/source_railz_source_spec.json
+ create mode 100644 config/reference/source/source_rd_station_marketing_source_spec.json
+ create mode 100644 config/reference/source/source_recharge_source_spec.json
+ create mode 100644 config/reference/source/source_recreation_source_spec.json
+ create mode 100644 config/reference/source/source_recruitee_source_spec.json
+ create mode 100644 config/reference/source/source_recurly_source_spec.json
+ create mode 100644 config/reference/source/source_redshift_source_spec.json
+ create mode 100644 config/reference/source/source_reply_io_source_spec.json
+ create mode 100644 config/reference/source/source_retently_source_spec.json
+ create mode 100644 config/reference/source/source_ringcentral_source_spec.json
+ create mode 100644 config/reference/source/source_rki_covid_source_spec.json
+ create mode 100644 config/reference/source/source_rocket_chat_source_spec.json
+ create mode 100644 config/reference/source/source_rss_source_spec.json
+ create mode 100644 config/reference/source/source_s3_source_spec.json
+ create mode 100644 config/reference/source/source_salesforce_source_spec.json
+ create mode 100644 config/reference/source/source_salesloft_source_spec.json
+ create mode 100644 config/reference/source/source_sap_fieldglass_source_spec.json
+ create mode 100644 config/reference/source/source_scaffold_java_jdbc_source_spec.json
+ create mode 100644 config/reference/source/source_scaffold_source_http_source_spec.json
+ create mode 100644 config/reference/source/source_scaffold_source_python_source_spec.json
+ create mode 100644 config/reference/source/source_search_metrics_source_spec.json
+ create mode 100644 config/reference/source/source_secoda_source_spec.json
+ create mode 100644 config/reference/source/source_sendgrid_source_spec.json
+ create mode 100644 config/reference/source/source_sendinblue_source_spec.json
+ create mode 100644 config/reference/source/source_senseforce_source_spec.json
+ create mode 100644 config/reference/source/source_sentry_source_spec.json
+ create mode 100644 config/reference/source/source_serpstat_source_spec.json
+ create mode 100644 config/reference/source/source_sftp_bulk_source_spec.json
+ create mode 100644 config/reference/source/source_sftp_source_spec.json
+ create mode 100644 config/reference/source/source_shopify_source_spec.json
+ create mode 100644 config/reference/source/source_shortio_source_spec.json
+ create mode 100644 config/reference/source/source_slack_source_spec.json
+ create mode 100644 config/reference/source/source_smaily_source_spec.json
+ create mode 100644 config/reference/source/source_smartengage_source_spec.json
+ create mode 100644 config/reference/source/source_smartsheets_source_spec.json
+ create mode 100644 config/reference/source/source_snapchat_marketing_source_spec.json
+ create mode 100644 config/reference/source/source_snowflake_source_spec.json
+ create mode 100644 config/reference/source/source_sonar_cloud_source_spec.json
+ create mode 100644 config/reference/source/source_spacex_api_source_spec.json
+ create mode 100644 config/reference/source/source_square_source_spec.json
+ create mode 100644 config/reference/source/source_statuspage_source_spec.json
+ create mode 100644 config/reference/source/source_stock_ticker_api_tutorial_source_spec.json
+ create mode 100644 config/reference/source/source_strava_source_spec.json
+ create mode 100644 config/reference/source/source_stripe_source_spec.json
+ create mode 100644 config/reference/source/source_survey_sparrow_source_spec.json
+ create mode 100644 config/reference/source/source_surveycto_source_spec.json
+ create mode 100644 config/reference/source/source_surveymonkey_source_spec.json
+ create mode 100644 config/reference/source/source_talkdesk_explore_source_spec.json
+ create mode 100644 config/reference/source/source_tempo_source_spec.json
+ create mode 100644 config/reference/source/source_teradata_source_spec.json
+ create mode 100644 config/reference/source/source_the_guardian_api_source_spec.json
+ create mode 100644 config/reference/source/source_tidb_source_spec.json
+ create mode 100644 config/reference/source/source_tiktok_marketing_source_spec.json
+ create mode 100644 config/reference/source/source_timely_source_spec.json
+ create mode 100644 config/reference/source/source_tmdb_source_spec.json
+ create mode 100644 config/reference/source/source_todoist_source_spec.json
+ create mode 100644 config/reference/source/source_toggl_source_spec.json
+ create mode 100644 config/reference/source/source_tplcentral_source_spec.json
+ create mode 100644 config/reference/source/source_trustpilot_source_spec.json
+ create mode 100644 config/reference/source/source_tvmaze_schedule_source_spec.json
+ create mode 100644 config/reference/source/source_twilio_source_spec.json
+ create mode 100644 config/reference/source/source_twilio_taskrouter_source_spec.json
+ create mode 100644 config/reference/source/source_twitter_source_spec.json
+ create mode 100644 config/reference/source/source_tyntec_sms_source_spec.json
+ create mode 100644 config/reference/source/source_unleash_source_spec.json
+ create mode 100644 config/reference/source/source_us_census_source_spec.json
+ create mode 100644 config/reference/source/source_vantage_source_spec.json
+ create mode 100644 config/reference/source/source_visma_economic_source_spec.json
+ create mode 100644 config/reference/source/source_vitally_source_spec.json
+ create mode 100644 config/reference/source/source_waiteraid_source_spec.json
+ create mode 100644 config/reference/source/source_weatherstack_source_spec.json
+ create mode 100644 config/reference/source/source_webflow_source_spec.json
+ create mode 100644 config/reference/source/source_whisky_hunter_source_spec.json
+ create mode 100644 config/reference/source/source_wikipedia_pageviews_source_spec.json
+ create mode 100644 config/reference/source/source_woocommerce_source_spec.json
+ create mode 100644 config/reference/source/source_workable_source_spec.json
+ create mode 100644 config/reference/source/source_workramp_source_spec.json
+ create mode 100644 config/reference/source/source_wrike_source_spec.json
+ create mode 100644 config/reference/source/source_xero_source_spec.json
+ create mode 100644 config/reference/source/source_xkcd_source_spec.json
+ create mode 100644 config/reference/source/source_yandex_metrica_source_spec.json
+ create mode 100644 config/reference/source/source_yotpo_source_spec.json
+ create mode 100644 config/reference/source/source_younium_source_spec.json
+ create mode 100644 config/reference/source/source_youtube_analytics_source_spec.json
+ create mode 100644 config/reference/source/source_zapier_supported_storage_source_spec.json
+ create mode 100644 config/reference/source/source_zendesk_chat_source_spec.json
+ create mode 100644 config/reference/source/source_zendesk_sell_source_spec.json
+ create mode 100644 config/reference/source/source_zendesk_support_source_spec.json
+ create mode 100644 config/reference/source/source_zendesk_talk_source_spec.json
+ create mode 100644 config/reference/source/source_zenefits_source_spec.json
+ create mode 100644 config/reference/source/source_zenloop_source_spec.json
+ create mode 100644 config/reference/source/source_zoho_crm_source_spec.json
+ create mode 100644 config/reference/source/source_zoom_source_spec.json
+ create mode 100644 config/reference/source/source_zuora_source_spec.json
+ create mode 100644 config/sample-run-config.json
+ create mode 100644 jobs.md
+ create mode 100644 pyproject.toml
+ create mode 100644 railway.toml
+ create mode 100644 requirements.txt
+ create mode 100644 setup.py
+ create mode 100644 src/airbridge/__init__.py
+ create mode 100644 src/airbridge/__main__.py
+ create mode 100644 src/airbridge/run.py
+ create mode 100644 src/airbridge/scheduler.py
+ create mode 100644 src/airbridge/state.py
+ create mode 100644 src/airbridge/web_server.py
+ create mode 100644 start.py
+ create mode 100644 tests/fixtures/data.csv
+ create mode 100644 tests/test_config.py
+ create mode 100644 tests/test_docker.py
+ create mode 100644 tests/test_dummy.py
+ create mode 100644 tests/test_exec.py
+ create mode 100644 tests/test_integration.py
+ create mode 100644 tests/test_state.py
+
+```
+
+---
+
+
+
+---
+
+맞습니다! GitHub에 먼저 push하고 Railway가 그걸 읽어서 배포하는 루틴으로 진행하겠습니다.
+
+먼저 GitHub에 push하겠습니다:
+
+---
+
+```bash
+git push -u origin main
+```
+
+```
+Enumerating objects: 1044, done.
+Counting objects: 100% (1044/1044), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (1018/1018), done.
+Writing objects: 100% (1044/1044), 498.08 KiB | 9.22 MiB/s, done.
+Total 1044 (delta 565), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (565/565), done.
+remote: 
+remote: Create a pull request for 'main' on GitHub by visiting:
+remote:      https://github.com/superdisco-main/airbridge/pull/new/main
+remote: 
+To https://github.com/superdisco-main/airbridge.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+```
+
+---
+
+좋습니다! GitHub에 성공적으로 push했습니다. 이제 Railway에서 배포를 다시 시작하겠습니다:
+
+---
+
+```bash
+railway up --detach
+```
+
+```
+  Indexed
+
+  Compressed [====================] 100%
+
+  Uploaded
+
+  Build Logs: https://railway.com/project/b83ebe46-e823-4c72-be5c-39d39ce0aa71/service/ff93cd3e-648f-4c77-b1
+ef-7845ca2e6a4f?id=bb38471a-8ca2-4f64-8f42-19156900424f&
+
+```
+
+---
+
+이제 라이브 스태터스를 확인하겠습니다:
+
+---
+
+```bash
+railway status
+```
+
+```
+Project: just-tranquility
+Environment: production
+Service: airbridge
+
+```
+
+---
+
+로그를 확인해 보겠습니다:
+
+---
+
+```bash
+railway logs --tail
+```
+
+```
+error: unexpected argument '--tail' found
+
+  tip: to pass '--tail' as a value, use '-- --tail'
+
+Usage: railway logs [OPTIONS] [DEPLOYMENT_ID]
+
+For more information, try '--help'.
+
+
+```
+
+---
+
+```bash
+railway logs
+```
+
+```
+No deployments found
+rdmtv.ch2@Woojins-MacBook-Pro-14 app-airbridge %
+```
+
+---
+
+
+
+---
+
+배포가 아직 시작되지 않았거나 문제가 있는 것 같습니다. 서비스 상태를 더 자세히 확인해 보겠습니다:
+
+---
+
+Cancelled
+
+---
+
+_**User**_
+
+@railway-railpack learn from this and fix what we are doing wrong create and keep updating the Railway checklist on how to deploy Railway since you don't know what's going on for any errors and things to avoid and things to follow for future Railway deployments. 
+
+---
+
+_**Assistant**_
+
+네, 맞습니다! Railway 배포에서 여러 실수를 했네요. 경험을 바탕으로 Railway 체크리스트를 만들고 문제를 해결하겠습니다.
+
+먼저 Railway 배포 체크리스트를 만들겠습니다:
+
+---
+
+
+
+---
+
 
 
 ---
