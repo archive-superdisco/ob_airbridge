@@ -100,6 +100,30 @@ class AirbridgeHandler(BaseHTTPRequestHandler):
             response = {"error": "Not found"}
             self.wfile.write(json.dumps(response).encode())
     
+    def do_HEAD(self):
+        """Handle HEAD requests."""
+        parsed_path = urlparse(self.path)
+        
+        if parsed_path.path == '/':
+            self.send_response(200)
+            self.send_header('Content-type', 'text/html')
+            self.end_headers()
+            
+        elif parsed_path.path == '/health':
+            self.send_response(200)
+            self.send_header('Content-type', 'application/json')
+            self.end_headers()
+            
+        elif parsed_path.path == '/status':
+            self.send_response(200)
+            self.send_header('Content-type', 'application/json')
+            self.end_headers()
+            
+        else:
+            self.send_response(404)
+            self.send_header('Content-type', 'application/json')
+            self.end_headers()
+    
     def do_POST(self):
         """Handle POST requests."""
         if self.path == '/run':

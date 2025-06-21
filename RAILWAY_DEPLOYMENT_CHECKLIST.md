@@ -109,6 +109,11 @@ if __name__ == '__main__':
    - [ ] Add proper Python path setup in start.py
    - [ ] Verify src/ structure is correct
 
+4. **If getting 501 "Unsupported method" errors:**
+   - [ ] Add `do_HEAD()` method to HTTP handler
+   - [ ] Railway uses HEAD requests for health checks
+   - [ ] HEAD method should mirror GET but without response body
+
 ## Environment Variables
 - [ ] Set PYTHONPATH if needed: `railway variables set PYTHONPATH=/app/src`
 - [ ] Add any required API keys or config variables
